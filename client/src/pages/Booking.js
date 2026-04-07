@@ -24,7 +24,7 @@ const Booking = () => {
     setSlots(data);
   };
 
-  useEffect(() => { fetchSlots(); }, [form.date, form.serviceType]);
+  useEffect(() => { fetchSlots(); }, [form.date, form.serviceType]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchEstimate = async () => {
     if (!form.serviceType || !form.vehicleId) return;
@@ -34,7 +34,7 @@ const Booking = () => {
     setEstimate(data);
   };
 
-  useEffect(() => { fetchEstimate(); }, [form.serviceType, form.vehicleId]);
+  useEffect(() => { fetchEstimate(); }, [form.serviceType, form.vehicleId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleSubmit = async () => {
     if (!form.slotId) return toast.error('Please select a time slot');

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { getDashboard } from '../../services/api';
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell, Legend } from 'recharts';
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from 'recharts';
 import Loader from '../../components/Loader';
 
 const StatCard = ({ icon, label, value, color }) => (

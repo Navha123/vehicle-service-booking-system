@@ -9,7 +9,7 @@ const AdminUsers = () => {
   const [roleFilter, setRoleFilter] = useState('');
 
   const fetchUsers = () => getUsers(roleFilter).then(r => setUsers(r.data)).finally(() => setLoading(false));
-  useEffect(() => { fetchUsers(); }, [roleFilter]);
+  useEffect(() => { fetchUsers(); }, [roleFilter]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleToggle = async (id) => {
     try {
